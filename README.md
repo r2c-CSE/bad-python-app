@@ -52,3 +52,7 @@ Host: localhost:5000
 Cookie: api_key=myapisecret
 
 ...
+
+Semgrep CI/CD Demonstration
+
+This repository is used to demonstrate Semgrep integration with GitHub Actions, pull request scanning, and vulnerability triage.
